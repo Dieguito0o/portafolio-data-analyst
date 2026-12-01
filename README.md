@@ -16,6 +16,7 @@ Convierto datos en decisiones de negocio con **SQL, Python y Power BI**.
 |---|---|---|---|
 | 1 | [**Dashboard de desempeño comercial · Andes Retail Group**](proyecto-09-andes-retail-dashboard/) | Power BI · DAX · Python | El ingreso cayó −6,8 % con margen estable; **~86 % de la caída** vino de clientes Premium en verano |
 | 2 | [**Estrategia comercial inmobiliaria · Andes Capital Real Estate**](proyecto-10-andes-capital-real-estate/) | Power BI · DAX · Modelado estrella · Cohortes | Ingreso **+11,1 % YoY**; el 77 % de los clientes recompra en ~9 meses |
+| 3 | [**Proyecto Final · RappiPlus**](proyecto-final-rappiplus/) | Python · SQL · Test A/B · Power BI | Profit neto 30 %, pero el 18 % de los pedidos se vende bajo costo; mayor fuga del funnel en el pago |
 
 ### Vista rápida
 
