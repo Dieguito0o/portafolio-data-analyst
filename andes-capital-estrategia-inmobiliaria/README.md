@@ -1,6 +1,7 @@
 # Estrategia comercial inmobiliaria · Andes Capital Real Estate
 
 **Herramientas:** Power BI · DAX · Power Query · Modelado en esquema estrella · Análisis de cohortes
+**Mi rol:** proyecto individual: modelado de datos, más de 30 medidas DAX, dashboard de 3 páginas y recomendaciones. ✅ Aprobado por revisor experto (TripleTen).
 
 ## 🎯 Problema
 Una inmobiliaria con operación en **Bogotá y Ciudad de México** tenía **8.500 ventas de propiedades** (2023–2024) solo a nivel transaccional, sin una visión clara de ingresos, canales, segmentos de clientes ni recompra.
@@ -36,6 +37,15 @@ Una inmobiliaria con operación en **Bogotá y Ciudad de México** tenía **8.50
   - campañas de retención entre los 6 y 9 meses de la primera compra;
   - reactivar al segmento Alto patrimonio, que está estancado (+0,5 %).
 
+## 🧠 Mis decisiones (y por qué)
+- **Elegí un esquema estrella** (hechos al centro y dimensiones alrededor) con relaciones 1:* de dirección simple. Así las medidas DAX filtran de forma predecible y el modelo sigue siendo fácil de mantener.
+- **Usé una tabla de fechas dinámica** (`CALENDAR` + `ADDCOLUMNS`) para que funciones como YTD y SAMEPERIODLASTYEAR respondan bien a cualquier periodo, sin fechas fijas.
+- **Comparé los canales por comisión, no solo por ingreso.** Así vi que el canal Directo tiene un ticket similar con mucha menos comisión (1,5 % vs 4,0 %), y por eso recomendé escalarlo.
+- **Usé cohortes por mes de primera compra** para medir la recompra en el tiempo y ubicar el momento ideal de retención (6 a 9 meses).
+
+## 🔁 Qué mejoraría en una siguiente versión
+- Calcular `Primera Compra` con `CALCULATE(MIN(...), ALLEXCEPT(...))` para hacer el modelo más robusto.
+
 ## 🖼️ Capturas
 **Overview ejecutivo**
 ![Overview](img/01_overview.png)
@@ -49,5 +59,5 @@ Una inmobiliaria con operación en **Bogotá y Ciudad de México** tenía **8.50
 ## 📁 Archivos
 | Archivo | Descripción |
 |---|---|
-| `Proyecto10_Andes_Capital.pbix` | Dashboard de Power BI (ábrelo con Power BI Desktop) |
+| `Andes_Capital_Dashboard.pbix` | Dashboard de Power BI (ábrelo con Power BI Desktop) |
 | `img/` | Capturas del dashboard |

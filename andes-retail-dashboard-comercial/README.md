@@ -1,7 +1,7 @@
 # Dashboard de desempeño comercial · Andes Retail Group (2024–2025)
 
 **Herramientas:** Power BI (DAX, Power Query) · Python (Pandas) · Storytelling SCQA
-**Estado:** ✅ Proyecto aprobado (TripleTen)
+**Mi rol:** proyecto individual: validación de datos, modelo DAX, diseño del dashboard y recomendaciones. ✅ Aprobado por revisor experto (TripleTen).
 
 ## 🎯 Problema
 Andes Retail Group vende en **Perú, Chile y Colombia** en 4 categorías (Electrónica, Ropa, Deportes y Hogar). La dirección necesitaba entender cómo evolucionó el negocio entre 2024 y 2025 y dónde había oportunidades. Los datos estaban dispersos en **5.000 pedidos** transaccionales.
@@ -25,6 +25,12 @@ Andes Retail Group vende en **Perú, Chile y Colombia** en 4 categorías (Electr
   - programa de fidelización (el 75 % de los clientes compra una sola vez);
   - evitar descuentos masivos.
 
+## 🧠 Mis decisiones (y por qué)
+- **Validé antes de graficar.** Comprobé que `Ingresos = Precio × Unidades` en el 100 % de las filas y que la estación correspondiera al hemisferio sur. Si los datos fallaban ahí, cualquier hallazgo sería falso.
+- **Separé volumen de precio.** Como el margen se mantuvo en 35 %, concluí que el problema era de cantidad de pedidos y no de precios. Por eso **desaconsejé hacer descuentos masivos**.
+- **Usé un mapa de calor Segmento × Estación** para ubicar la caída. Una sola celda, Premium en verano, explicaba el ~86 % del problema, algo que no se ve mirando los totales.
+- **Organicé el dashboard en dos niveles:** un overview para dirección y un detalle con filtros cruzados para el análisis.
+
 ## 🖼️ Capturas
 **Overview ejecutivo**
 ![Overview](img/01_overview.png)
@@ -35,6 +41,6 @@ Andes Retail Group vende en **Perú, Chile y Colombia** en 4 categorías (Electr
 ## 📁 Archivos
 | Archivo | Descripción |
 |---|---|
-| `Proyecto9_Andes_Retail.pbix` | Dashboard de Power BI (ábrelo con Power BI Desktop) |
+| `Andes_Retail_Dashboard.pbix` | Dashboard de Power BI (ábrelo con Power BI Desktop) |
 | `analisis_exploratorio.ipynb` | Notebook con la validación de datos, las respuestas a las preguntas de negocio y la narrativa SCQA |
 | `img/` | Capturas del dashboard |
