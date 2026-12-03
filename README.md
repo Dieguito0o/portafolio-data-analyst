@@ -19,6 +19,7 @@ Respondo preguntas de negocio con **SQL**, preparo y analizo datos con **Python*
 | [**Diagnóstico de rentabilidad y crecimiento · RappiPlus**](rappiplus-diagnostico-rentabilidad/) | ¿El servicio gana dinero, dónde pierde usuarios y funcionan los cambios? | **SQL** · Python · Test A/B · Power BI | Profit neto 30 %, pero **el 18 % de los pedidos se vende bajo costo**; la mayor fuga del funnel está en el pago |
 | [**Estrategia comercial inmobiliaria · Andes Capital**](andes-capital-estrategia-inmobiliaria/) | ¿Qué canales, segmentos y clientes impulsan el ingreso? | Power BI · DAX · Modelo estrella · Cohortes | Ingreso **+11,1 % YoY**; el 77 % de los clientes recompra en ~9 meses |
 | [**Dashboard de desempeño comercial · Andes Retail**](andes-retail-dashboard-comercial/) | ¿Por qué cayeron las ventas de un retailer en 3 países? | Power BI · DAX · Python | **~86 % de la caída** (−6,8 %) vino de clientes Premium en verano |
+| [**Análisis de clientes y segmentación · ConnectaTel**](https://github.com/Dieguito0o/connectatel-analisis-clientes) *(repositorio aparte)* | ¿Cómo usan sus planes los clientes de una telco y dónde hay oportunidades? | Python · pandas · Estadística · Outliers (IQR) | Los clientes de **alto uso** siguen en el plan Básico y pagan extras más caros: hay espacio para un plan intermedio |
 
 Cada proyecto incluye el **contexto**, **mis decisiones y por qué las tomé**, los **resultados** y la **evidencia**: dashboards, consultas SQL, notebooks y datos limpios.
 
